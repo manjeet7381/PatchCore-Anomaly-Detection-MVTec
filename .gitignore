@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+patchcore_env/
+venv/
+env/
+.venv/
+
+# MVTec dataset
+mvtec_anomaly_detection/
+*.zip
+
+# Training results and model files
+PatchCore_Results/
+results/
+outputs/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Logs
+*.log/
+logs/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env

@@ -1,0 +1,8 @@
+# Update dataset_root to the folder that contains the "bottle" directory.
+dataset_root: "E:/TITAN/2/mvtec_anomaly_detection"
+category: "bottle"
+image_size: 256
+memory_bank_size: 10000
+batch_size: 16
+num_workers: 0
+seed: 42
